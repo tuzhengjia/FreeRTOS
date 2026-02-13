@@ -1,0 +1,12 @@
+freertos\port.o: ..\Mid\FreeRtos\Portable\port.c
+freertos\port.o: ..\Mid\FreeRtos\include\FreeRTOS.h
+freertos\port.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos\port.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos\port.o: ..\Mid\FreeRtos\FreeRTOSConfig.h
+freertos\port.o: ..\Mid\FreeRtos\include\projdefs.h
+freertos\port.o: ..\Mid\FreeRtos\include\portable.h
+freertos\port.o: ..\Mid\FreeRtos\include\deprecated_definitions.h
+freertos\port.o: ..\Mid\FreeRtos\Portable\portmacro.h
+freertos\port.o: ..\Mid\FreeRtos\include\mpu_wrappers.h
+freertos\port.o: ..\Mid\FreeRtos\include\task.h
+freertos\port.o: ..\Mid\FreeRtos\include\list.h

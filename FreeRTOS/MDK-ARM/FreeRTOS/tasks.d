@@ -1,0 +1,16 @@
+freertos\tasks.o: ..\Mid\FreeRtos\Source\tasks.c
+freertos\tasks.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos\tasks.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\string.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\FreeRTOS.h
+freertos\tasks.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos\tasks.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos\tasks.o: ..\Mid\FreeRtos\FreeRTOSConfig.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\projdefs.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\portable.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\deprecated_definitions.h
+freertos\tasks.o: ..\Mid\FreeRtos\Portable\portmacro.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\mpu_wrappers.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\task.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\list.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\timers.h
+freertos\tasks.o: ..\Mid\FreeRtos\include\stack_macros.h

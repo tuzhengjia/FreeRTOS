@@ -1,0 +1,14 @@
+freertos\stream_buffer.o: ..\Mid\FreeRtos\Source\stream_buffer.c
+freertos\stream_buffer.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\string.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\FreeRTOS.h
+freertos\stream_buffer.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos\stream_buffer.o: D:\software\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\FreeRTOSConfig.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\projdefs.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\portable.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\deprecated_definitions.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\Portable\portmacro.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\mpu_wrappers.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\task.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\list.h
+freertos\stream_buffer.o: ..\Mid\FreeRtos\include\stream_buffer.h
